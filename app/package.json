@@ -1,0 +1,18 @@
+{
+  "name": "ai-news-hub",
+  "version": "1.0.0",
+  "description": "A visual, interactive, self-updating portal for AI news, free courses, and videos — agents, coding, LLMs and beyond.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "update-data": "node scripts/update-data.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "rss-parser": "^3.13.0"
+  }
+}

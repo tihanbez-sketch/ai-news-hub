@@ -1,0 +1,4 @@
+node_modules/
+logs/
+app/public/data/enhanced.json
+.DS_Store
